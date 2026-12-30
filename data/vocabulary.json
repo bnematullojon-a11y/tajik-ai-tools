@@ -2,19 +2,1339 @@
   "schema_version": 1,
   "language": "tg",
   "gloss_language": "en",
-  "notice": "Small illustrative starter dataset. Entries need review by fluent Tajik speakers and are not an authoritative dictionary.",
+  "notice": "Community-built English–Tajik starter glossary. Entries are concise lookup equivalents, not a complete dictionary; meanings can vary by context and require fluent-speaker review.",
   "entries": [
-    {"id":"tg-hello","tajik":"Салом","transliteration":"salom","english":"Hello","category":"greeting","example":"Салом! — Hello!","notes":"Common greeting; usage varies by context."},
-    {"id":"tg-thanks","tajik":"Ташаккур","transliteration":"tashakkur","english":"Thank you","category":"greeting","example":"Ташаккур! — Thank you!","notes":"Polite expression of thanks."},
-    {"id":"tg-goodbye","tajik":"Хайр","transliteration":"khayr","english":"Goodbye","category":"greeting","example":"Хайр! — Goodbye!","notes":"Common farewell."},
-    {"id":"tg-yes","tajik":"Ҳа","transliteration":"ha","english":"Yes","category":"everyday","example":"Ҳа, фаҳмидам. — Yes, I understood.","notes":"Common affirmative response."},
-    {"id":"tg-no","tajik":"Не","transliteration":"ne","english":"No","category":"everyday","example":"Не, раҳмат. — No, thank you.","notes":"Common negative response."},
-    {"id":"tg-water","tajik":"Об","transliteration":"ob","english":"Water","category":"nature","example":"Оби тоза — clean water","notes":"Noun."},
-    {"id":"tg-book","tajik":"Китоб","transliteration":"kitob","english":"Book","category":"everyday","example":"Китоби нав — a new book","notes":"Noun."},
-    {"id":"tg-home","tajik":"Хона","transliteration":"khona","english":"House; home","category":"everyday","example":"Хонаи ман — my house","notes":"Meaning depends on context."},
-    {"id":"tg-friend","tajik":"Дӯст","transliteration":"dust","english":"Friend","category":"people","example":"Дӯсти хуб — a good friend","notes":"Noun."},
-    {"id":"tg-family","tajik":"Оила","transliteration":"oila","english":"Family","category":"people","example":"Оилаи ман — my family","notes":"Noun."},
-    {"id":"tg-sun","tajik":"Офтоб","transliteration":"oftob","english":"Sun","category":"nature","example":"Нури офтоб — sunlight","notes":"Noun."},
-    {"id":"tg-mountain","tajik":"Кӯҳ","transliteration":"kuh","english":"Mountain","category":"nature","example":"Кӯҳҳои баланд — high mountains","notes":"Noun."}
+    {
+      "id": "tg-hello",
+      "tajik": "Салом",
+      "transliteration": "salom",
+      "english": "Hello",
+      "category": "greeting",
+      "example": "Салом! — Hello!",
+      "notes": "Common greeting; usage varies by context."
+    },
+    {
+      "id": "tg-thanks",
+      "tajik": "Ташаккур",
+      "transliteration": "tashakkur",
+      "english": "Thank you",
+      "category": "greeting",
+      "example": "Ташаккур! — Thank you!",
+      "notes": "Polite expression of thanks."
+    },
+    {
+      "id": "tg-goodbye",
+      "tajik": "Хайр",
+      "transliteration": "khayr",
+      "english": "Goodbye",
+      "category": "greeting",
+      "example": "Хайр! — Goodbye!",
+      "notes": "Common farewell."
+    },
+    {
+      "id": "tg-yes",
+      "tajik": "Ҳа",
+      "transliteration": "ha",
+      "english": "Yes",
+      "category": "everyday",
+      "example": "Ҳа, фаҳмидам. — Yes, I understood.",
+      "notes": "Common affirmative response."
+    },
+    {
+      "id": "tg-no",
+      "tajik": "Не",
+      "transliteration": "ne",
+      "english": "No",
+      "category": "everyday",
+      "example": "Не, раҳмат. — No, thank you.",
+      "notes": "Common negative response."
+    },
+    {
+      "id": "tg-water",
+      "tajik": "Об",
+      "transliteration": "ob",
+      "english": "Water",
+      "category": "nature",
+      "example": "Оби тоза — clean water",
+      "notes": "Noun."
+    },
+    {
+      "id": "tg-book",
+      "tajik": "Китоб",
+      "transliteration": "kitob",
+      "english": "Book",
+      "category": "everyday",
+      "example": "Китоби нав — a new book",
+      "notes": "Noun."
+    },
+    {
+      "id": "tg-home",
+      "tajik": "Хона",
+      "transliteration": "khona",
+      "english": "House; home",
+      "category": "everyday",
+      "example": "Хонаи ман — my house",
+      "notes": "Meaning depends on context."
+    },
+    {
+      "id": "tg-friend",
+      "tajik": "Дӯст",
+      "transliteration": "dust",
+      "english": "Friend",
+      "category": "people",
+      "example": "Дӯсти хуб — a good friend",
+      "notes": "Noun."
+    },
+    {
+      "id": "tg-family",
+      "tajik": "Оила",
+      "transliteration": "oila",
+      "english": "Family",
+      "category": "people",
+      "example": "Оилаи ман — my family",
+      "notes": "Noun."
+    },
+    {
+      "id": "tg-sun",
+      "tajik": "Офтоб",
+      "transliteration": "oftob",
+      "english": "Sun",
+      "category": "nature",
+      "example": "Нури офтоб — sunlight",
+      "notes": "Noun."
+    },
+    {
+      "id": "tg-mountain",
+      "tajik": "Кӯҳ",
+      "transliteration": "kuh",
+      "english": "Mountain",
+      "category": "nature",
+      "example": "Кӯҳҳои баланд — high mountains",
+      "notes": "Noun."
+    },
+    {
+      "id": "en-tg-0001",
+      "tajik": "Субҳ ба хайр",
+      "transliteration": "",
+      "english": "good morning",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0002",
+      "tajik": "Рӯз ба хайр",
+      "transliteration": "",
+      "english": "good afternoon",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0003",
+      "tajik": "Шом ба хайр",
+      "transliteration": "",
+      "english": "good evening",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0004",
+      "tajik": "Шаб ба хайр",
+      "transliteration": "",
+      "english": "good night",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0005",
+      "tajik": "Хуш омадед",
+      "transliteration": "",
+      "english": "welcome",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0006",
+      "tajik": "Лутфан",
+      "transliteration": "",
+      "english": "please",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0007",
+      "tajik": "Марҳамат",
+      "transliteration": "",
+      "english": "you're welcome",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0008",
+      "tajik": "Бубахшед",
+      "transliteration": "",
+      "english": "excuse me",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0009",
+      "tajik": "Мебахшед",
+      "transliteration": "",
+      "english": "sorry",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0010",
+      "tajik": "Шумо чӣ хелед?",
+      "transliteration": "",
+      "english": "how are you?",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0011",
+      "tajik": "Ман хубам",
+      "transliteration": "",
+      "english": "I am fine",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0012",
+      "tajik": "Номи шумо чист?",
+      "transliteration": "",
+      "english": "what is your name?",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0013",
+      "tajik": "Номи ман ... аст",
+      "transliteration": "",
+      "english": "my name is",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0014",
+      "tajik": "То пагоҳ",
+      "transliteration": "",
+      "english": "see you tomorrow",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0015",
+      "tajik": "Табрик",
+      "transliteration": "",
+      "english": "congratulations",
+      "category": "greeting",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0016",
+      "tajik": "мард",
+      "transliteration": "",
+      "english": "man",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0017",
+      "tajik": "зан",
+      "transliteration": "",
+      "english": "woman",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0018",
+      "tajik": "кӯдак",
+      "transliteration": "",
+      "english": "child",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0019",
+      "tajik": "писар",
+      "transliteration": "",
+      "english": "boy",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0020",
+      "tajik": "духтар",
+      "transliteration": "",
+      "english": "girl",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0021",
+      "tajik": "модар",
+      "transliteration": "",
+      "english": "mother",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0022",
+      "tajik": "падар",
+      "transliteration": "",
+      "english": "father",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0023",
+      "tajik": "бародар",
+      "transliteration": "",
+      "english": "brother",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0024",
+      "tajik": "хоҳар",
+      "transliteration": "",
+      "english": "sister",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0025",
+      "tajik": "писар",
+      "transliteration": "",
+      "english": "son",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0026",
+      "tajik": "духтар",
+      "transliteration": "",
+      "english": "daughter",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0027",
+      "tajik": "шавҳар",
+      "transliteration": "",
+      "english": "husband",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0028",
+      "tajik": "зан",
+      "transliteration": "",
+      "english": "wife",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0029",
+      "tajik": "омӯзгор",
+      "transliteration": "",
+      "english": "teacher",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0030",
+      "tajik": "донишҷӯ",
+      "transliteration": "",
+      "english": "student",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0031",
+      "tajik": "духтур",
+      "transliteration": "",
+      "english": "doctor",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0032",
+      "tajik": "дӯстӣ",
+      "transliteration": "",
+      "english": "friendship",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0033",
+      "tajik": "мардум",
+      "transliteration": "",
+      "english": "people",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0034",
+      "tajik": "шахс",
+      "transliteration": "",
+      "english": "person",
+      "category": "people",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0035",
+      "tajik": "хона",
+      "transliteration": "",
+      "english": "house",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0036",
+      "tajik": "ҳуҷра",
+      "transliteration": "",
+      "english": "room",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0037",
+      "tajik": "дар",
+      "transliteration": "",
+      "english": "door",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0038",
+      "tajik": "тиреза",
+      "transliteration": "",
+      "english": "window",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0039",
+      "tajik": "миз",
+      "transliteration": "",
+      "english": "table",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0040",
+      "tajik": "курсӣ",
+      "transliteration": "",
+      "english": "chair",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0041",
+      "tajik": "кат",
+      "transliteration": "",
+      "english": "bed",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0042",
+      "tajik": "мактаб",
+      "transliteration": "",
+      "english": "school",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0043",
+      "tajik": "донишгоҳ",
+      "transliteration": "",
+      "english": "university",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0044",
+      "tajik": "кор",
+      "transliteration": "",
+      "english": "work",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0045",
+      "tajik": "пул",
+      "transliteration": "",
+      "english": "money",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0046",
+      "tajik": "бозор",
+      "transliteration": "",
+      "english": "market",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0047",
+      "tajik": "мағоза",
+      "transliteration": "",
+      "english": "shop",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0048",
+      "tajik": "мошин",
+      "transliteration": "",
+      "english": "car",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0049",
+      "tajik": "автобус",
+      "transliteration": "",
+      "english": "bus",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0050",
+      "tajik": "роҳ",
+      "transliteration": "",
+      "english": "road",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0051",
+      "tajik": "шаҳр",
+      "transliteration": "",
+      "english": "city",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0052",
+      "tajik": "деҳа",
+      "transliteration": "",
+      "english": "village",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0053",
+      "tajik": "кишвар",
+      "transliteration": "",
+      "english": "country",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0054",
+      "tajik": "забон",
+      "transliteration": "",
+      "english": "language",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0055",
+      "tajik": "калима",
+      "transliteration": "",
+      "english": "word",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0056",
+      "tajik": "савол",
+      "transliteration": "",
+      "english": "question",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0057",
+      "tajik": "ҷавоб",
+      "transliteration": "",
+      "english": "answer",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0058",
+      "tajik": "вақт",
+      "transliteration": "",
+      "english": "time",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0059",
+      "tajik": "рӯз",
+      "transliteration": "",
+      "english": "day",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0060",
+      "tajik": "ҳафта",
+      "transliteration": "",
+      "english": "week",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0061",
+      "tajik": "моҳ",
+      "transliteration": "",
+      "english": "month",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0062",
+      "tajik": "сол",
+      "transliteration": "",
+      "english": "year",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0063",
+      "tajik": "имрӯз",
+      "transliteration": "",
+      "english": "today",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0064",
+      "tajik": "пагоҳ",
+      "transliteration": "",
+      "english": "tomorrow",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0065",
+      "tajik": "дирӯз",
+      "transliteration": "",
+      "english": "yesterday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0066",
+      "tajik": "субҳ",
+      "transliteration": "",
+      "english": "morning",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0067",
+      "tajik": "шом",
+      "transliteration": "",
+      "english": "evening",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0068",
+      "tajik": "шаб",
+      "transliteration": "",
+      "english": "night",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0069",
+      "tajik": "хӯрок",
+      "transliteration": "",
+      "english": "food",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0070",
+      "tajik": "нон",
+      "transliteration": "",
+      "english": "bread",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0071",
+      "tajik": "биринҷ",
+      "transliteration": "",
+      "english": "rice",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0072",
+      "tajik": "гӯшт",
+      "transliteration": "",
+      "english": "meat",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0073",
+      "tajik": "шир",
+      "transliteration": "",
+      "english": "milk",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0074",
+      "tajik": "чой",
+      "transliteration": "",
+      "english": "tea",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0075",
+      "tajik": "қаҳва",
+      "transliteration": "",
+      "english": "coffee",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0076",
+      "tajik": "себ",
+      "transliteration": "",
+      "english": "apple",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0077",
+      "tajik": "ангур",
+      "transliteration": "",
+      "english": "grape",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0078",
+      "tajik": "мева",
+      "transliteration": "",
+      "english": "fruit",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0079",
+      "tajik": "сабзавот",
+      "transliteration": "",
+      "english": "vegetable",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0080",
+      "tajik": "намак",
+      "transliteration": "",
+      "english": "salt",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0081",
+      "tajik": "шакар",
+      "transliteration": "",
+      "english": "sugar",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0082",
+      "tajik": "нарх",
+      "transliteration": "",
+      "english": "price",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0083",
+      "tajik": "зебо",
+      "transliteration": "",
+      "english": "beautiful",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0084",
+      "tajik": "калон",
+      "transliteration": "",
+      "english": "big",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0085",
+      "tajik": "хурд",
+      "transliteration": "",
+      "english": "small",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0086",
+      "tajik": "хуб",
+      "transliteration": "",
+      "english": "good",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0087",
+      "tajik": "бад",
+      "transliteration": "",
+      "english": "bad",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0088",
+      "tajik": "нав",
+      "transliteration": "",
+      "english": "new",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0089",
+      "tajik": "кӯҳна",
+      "transliteration": "",
+      "english": "old",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0090",
+      "tajik": "гарм",
+      "transliteration": "",
+      "english": "hot",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0091",
+      "tajik": "сард",
+      "transliteration": "",
+      "english": "cold",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0092",
+      "tajik": "осон",
+      "transliteration": "",
+      "english": "easy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0093",
+      "tajik": "душвор",
+      "transliteration": "",
+      "english": "difficult",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0094",
+      "tajik": "тез",
+      "transliteration": "",
+      "english": "fast",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0095",
+      "tajik": "суст",
+      "transliteration": "",
+      "english": "slow",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0096",
+      "tajik": "наздик",
+      "transliteration": "",
+      "english": "near",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0097",
+      "tajik": "дур",
+      "transliteration": "",
+      "english": "far",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0098",
+      "tajik": "ин ҷо",
+      "transliteration": "",
+      "english": "here",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0099",
+      "tajik": "он ҷо",
+      "transliteration": "",
+      "english": "there",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0100",
+      "tajik": "ман",
+      "transliteration": "",
+      "english": "I",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0101",
+      "tajik": "ту; шумо",
+      "transliteration": "",
+      "english": "you",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0102",
+      "tajik": "ӯ",
+      "transliteration": "",
+      "english": "he",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0103",
+      "tajik": "мо",
+      "transliteration": "",
+      "english": "we",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0104",
+      "tajik": "онҳо",
+      "transliteration": "",
+      "english": "they",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0105",
+      "tajik": "рафтан",
+      "transliteration": "",
+      "english": "to go",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0106",
+      "tajik": "омадан",
+      "transliteration": "",
+      "english": "to come",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0107",
+      "tajik": "дидан",
+      "transliteration": "",
+      "english": "to see",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0108",
+      "tajik": "донистан",
+      "transliteration": "",
+      "english": "to know",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0109",
+      "tajik": "сухан гуфтан",
+      "transliteration": "",
+      "english": "to speak",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0110",
+      "tajik": "хондан",
+      "transliteration": "",
+      "english": "to read",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0111",
+      "tajik": "навиштан",
+      "transliteration": "",
+      "english": "to write",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0112",
+      "tajik": "хӯрдан",
+      "transliteration": "",
+      "english": "to eat",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0113",
+      "tajik": "нӯшидан",
+      "transliteration": "",
+      "english": "to drink",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0114",
+      "tajik": "омӯхтан",
+      "transliteration": "",
+      "english": "to learn",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0115",
+      "tajik": "фаҳмидан",
+      "transliteration": "",
+      "english": "to understand",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0116",
+      "tajik": "дӯст доштан",
+      "transliteration": "",
+      "english": "to love",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0117",
+      "tajik": "ёрӣ додан",
+      "transliteration": "",
+      "english": "to help",
+      "category": "everyday",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0118",
+      "tajik": "дарё",
+      "transliteration": "",
+      "english": "river",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0119",
+      "tajik": "баҳр",
+      "transliteration": "",
+      "english": "sea",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0120",
+      "tajik": "кӯл",
+      "transliteration": "",
+      "english": "lake",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0121",
+      "tajik": "осмон",
+      "transliteration": "",
+      "english": "sky",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0122",
+      "tajik": "замин",
+      "transliteration": "",
+      "english": "earth",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0123",
+      "tajik": "дарахт",
+      "transliteration": "",
+      "english": "tree",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0124",
+      "tajik": "гул",
+      "transliteration": "",
+      "english": "flower",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0125",
+      "tajik": "борон",
+      "transliteration": "",
+      "english": "rain",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0126",
+      "tajik": "барф",
+      "transliteration": "",
+      "english": "snow",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0127",
+      "tajik": "шамол",
+      "transliteration": "",
+      "english": "wind",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0128",
+      "tajik": "оташ",
+      "transliteration": "",
+      "english": "fire",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0129",
+      "tajik": "санг",
+      "transliteration": "",
+      "english": "stone",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0130",
+      "tajik": "ҷангал",
+      "transliteration": "",
+      "english": "forest",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0131",
+      "tajik": "баҳор",
+      "transliteration": "",
+      "english": "spring",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0132",
+      "tajik": "тобистон",
+      "transliteration": "",
+      "english": "summer",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0133",
+      "tajik": "тирамоҳ",
+      "transliteration": "",
+      "english": "autumn",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0134",
+      "tajik": "зимистон",
+      "transliteration": "",
+      "english": "winter",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0135",
+      "tajik": "моҳ",
+      "transliteration": "",
+      "english": "moon",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "en-tg-0136",
+      "tajik": "ситора",
+      "transliteration": "",
+      "english": "star",
+      "category": "nature",
+      "example": "",
+      "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    }
   ]
-}
+}\n
