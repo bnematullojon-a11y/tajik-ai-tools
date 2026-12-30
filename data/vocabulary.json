@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "language": "tg",
+  "gloss_language": "en",
+  "notice": "Small illustrative starter dataset. Entries need review by fluent Tajik speakers and are not an authoritative dictionary.",
+  "entries": [
+    {"id":"tg-hello","tajik":"Салом","transliteration":"salom","english":"Hello","category":"greeting","example":"Салом! — Hello!","notes":"Common greeting; usage varies by context."},
+    {"id":"tg-thanks","tajik":"Ташаккур","transliteration":"tashakkur","english":"Thank you","category":"greeting","example":"Ташаккур! — Thank you!","notes":"Polite expression of thanks."},
+    {"id":"tg-goodbye","tajik":"Хайр","transliteration":"khayr","english":"Goodbye","category":"greeting","example":"Хайр! — Goodbye!","notes":"Common farewell."},
+    {"id":"tg-yes","tajik":"Ҳа","transliteration":"ha","english":"Yes","category":"everyday","example":"Ҳа, фаҳмидам. — Yes, I understood.","notes":"Common affirmative response."},
+    {"id":"tg-no","tajik":"Не","transliteration":"ne","english":"No","category":"everyday","example":"Не, раҳмат. — No, thank you.","notes":"Common negative response."},
+    {"id":"tg-water","tajik":"Об","transliteration":"ob","english":"Water","category":"nature","example":"Оби тоза — clean water","notes":"Noun."},
+    {"id":"tg-book","tajik":"Китоб","transliteration":"kitob","english":"Book","category":"everyday","example":"Китоби нав — a new book","notes":"Noun."},
+    {"id":"tg-home","tajik":"Хона","transliteration":"khona","english":"House; home","category":"everyday","example":"Хонаи ман — my house","notes":"Meaning depends on context."},
+    {"id":"tg-friend","tajik":"Дӯст","transliteration":"dust","english":"Friend","category":"people","example":"Дӯсти хуб — a good friend","notes":"Noun."},
+    {"id":"tg-family","tajik":"Оила","transliteration":"oila","english":"Family","category":"people","example":"Оилаи ман — my family","notes":"Noun."},
+    {"id":"tg-sun","tajik":"Офтоб","transliteration":"oftob","english":"Sun","category":"nature","example":"Нури офтоб — sunlight","notes":"Noun."},
+    {"id":"tg-mountain","tajik":"Кӯҳ","transliteration":"kuh","english":"Mountain","category":"nature","example":"Кӯҳҳои баланд — high mountains","notes":"Noun."}
+  ]
+}
