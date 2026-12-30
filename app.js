@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const search=$("#search"),list=$("#word-list"),count=$("#entry-count"),message=$("#result-message"),filters=[...document.querySelectorAll(".filter")],tabs=[...document.querySelectorAll(".tab")],panels=[$("#panel-vocabulary"),$("#panel-text")];
+const search=$("#search"),list=$("#word-list"),count=$("#entry-count"),message=$("#result-message"),filters=[...document.querySelectorAll(".filter")],tabs=[...document.querySelectorAll(".tab")],panels=[$("#panel-vocabulary"),$("#panel-text"),$("#panel-translator")];
 let entries=[],category="all";
 const norm=s=>String(s??"").normalize("NFC").toLocaleLowerCase().trim();
 function makeCard(e){const a=document.createElement("article");a.className="word-card";const top=document.createElement("div");top.className="word-top";const tg=document.createElement("span");tg.className="word-tajik";tg.lang="tg";tg.textContent=e.tajik;const en=document.createElement("span");en.className="word-english";en.textContent=e.english;top.append(tg,en);a.append(top);const meta=document.createElement("p");meta.className="word-meta";meta.textContent=e.category;a.append(meta);if(e.example){const ex=document.createElement("p");ex.className="word-example";ex.textContent=e.example;a.append(ex)}return a}
@@ -15,3 +15,27 @@ $("#clear-button").addEventListener("click",()=>{input.value="";output.value="";
 copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(output.value);status.textContent="Copied to clipboard."}catch{output.focus();output.select();status.textContent="Clipboard unavailable. Select the text and copy it manually."}});
 stats("");
 fetch("./data/vocabulary.json").then(r=>{if(!r.ok)throw Error(`Vocabulary request failed: ${r.status}`);return r.json()}).then(d=>{if(!Array.isArray(d.entries))throw Error("Invalid vocabulary data");entries=d.entries;render()}).catch(e=>{count.textContent="Unavailable";message.textContent="Could not load vocabulary. Run a local web server; see README.";const p=document.createElement("p");p.className="empty";p.textContent="Start a local server and reload the page.";list.replaceChildren(p);console.error(e)});
+
+// AI translator frontend scaffold. No API key or model call is included in this static site.
+const translateInput=$("#translate-input"),translateOutput=$("#translate-output"),translateButton=$("#translate-button"),translateStatus=$("#translate-status"),sourceLanguage=$("#source-language"),targetLanguage=$("#target-language");
+const TRANSLATE_API_URL="";
+translateButton.addEventListener("click",async()=>{
+  const text=translateInput.value.trim();
+  if(!text){translateStatus.textContent="Enter text to translate first.";return}
+  if(!TRANSLATE_API_URL){translateStatus.textContent="AI translation is not connected yet. Follow API_SETUP.md to deploy a secure backend, then set TRANSLATE_API_URL to its public HTTPS endpoint.";return}
+  translateButton.disabled=true;translateStatus.textContent="Translating…";
+  try{
+    const response=await fetch(TRANSLATE_API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,sourceLanguage:sourceLanguage.value,targetLanguage:targetLanguage.value})});
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok)throw new Error(data.error||"Translation request failed.");
+    if(typeof data.translation!=="string"||!data.translation.trim())throw new Error("The translation service returned an empty result.");
+    translateOutput.value=data.translation;translateStatus.textContent="Translation complete. Review the result, especially for formal or high-stakes use.";
+  }catch(error){translateStatus.textContent=error.message||"Could not reach the translation service."}
+  finally{translateButton.disabled=false}
+});
+$("#translate-copy").addEventListener("click",async()=>{
+  if(!translateOutput.value)return;
+  try{await navigator.clipboard.writeText(translateOutput.value);translateStatus.textContent="Translation copied."}
+  catch{translateOutput.focus();translateOutput.select();translateStatus.textContent="Clipboard unavailable. Select and copy the translation manually."}
+});
+$("#translate-clear").addEventListener("click",()=>{translateInput.value="";translateOutput.value="";translateStatus.textContent="Text cleared."});
