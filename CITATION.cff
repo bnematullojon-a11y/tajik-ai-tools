@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository."
+title: "Tajik AI Tools"
+type: software
+authors:
+  - family-names: "bnematullojon-a11y"
+    given-names: "Project maintainer"
+repository-code: "https://github.com/bnematullojon-a11y/tajik-ai-tools"
+license: MIT
