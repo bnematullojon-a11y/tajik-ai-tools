@@ -2,7 +2,7 @@
   "schema_version": 1,
   "language": "tg",
   "gloss_language": "en",
-  "notice": "Community-built English–Tajik starter glossary. Entries are concise lookup equivalents, not a complete dictionary; meanings can vary by context and require fluent-speaker review.",
+  "notice": "Community-built everyday English–Tajik starter glossary. Entries are practical lookup equivalents, not a complete dictionary; meanings vary by context and require fluent-speaker review.",
   "entries": [
     {
       "id": "tg-hello",
@@ -1335,6 +1335,1842 @@
       "category": "nature",
       "example": "",
       "notes": "Editorial starter translation; review by fluent Tajik speakers recommended."
+    },
+    {
+      "id": "daily-en-tg-0149",
+      "tajik": "Шумо чӣ хелед?",
+      "transliteration": "",
+      "english": "how are you",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0150",
+      "tajik": "Ман хубам",
+      "transliteration": "",
+      "english": "I am well",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0151",
+      "tajik": "Ташаккури зиёд",
+      "transliteration": "",
+      "english": "thank you very much",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0152",
+      "tajik": "Барори кор",
+      "transliteration": "",
+      "english": "good luck",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0153",
+      "tajik": "Рӯзи хуб дошта бошед",
+      "transliteration": "",
+      "english": "have a nice day",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0154",
+      "tajik": "Ба хона хуш омадед",
+      "transliteration": "",
+      "english": "welcome home",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0155",
+      "tajik": "Чӣ шуд?",
+      "transliteration": "",
+      "english": "what happened?",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0156",
+      "tajik": "Ман намефаҳмам",
+      "transliteration": "",
+      "english": "I don't understand",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0157",
+      "tajik": "Лутфан такрор кунед",
+      "transliteration": "",
+      "english": "please repeat",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0158",
+      "tajik": "Як лаҳза интизор шавед",
+      "transliteration": "",
+      "english": "wait a moment",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0159",
+      "tajik": "Ҳеҷ гап не",
+      "transliteration": "",
+      "english": "no problem",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0160",
+      "tajik": "Албатта",
+      "transliteration": "",
+      "english": "of course",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0161",
+      "tajik": "Шояд",
+      "transliteration": "",
+      "english": "maybe",
+      "category": "greeting",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0162",
+      "tajik": "Падару модар",
+      "transliteration": "",
+      "english": "parents",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0163",
+      "tajik": "Бобо",
+      "transliteration": "",
+      "english": "grandfather",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0164",
+      "tajik": "Бибӣ",
+      "transliteration": "",
+      "english": "grandmother",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0165",
+      "tajik": "Амак; тағо",
+      "transliteration": "",
+      "english": "uncle",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0166",
+      "tajik": "Амма; хола",
+      "transliteration": "",
+      "english": "aunt",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0167",
+      "tajik": "Ҷиян; амакбача; холабача",
+      "transliteration": "",
+      "english": "cousin",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0168",
+      "tajik": "Ҳамсоя",
+      "transliteration": "",
+      "english": "neighbor",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0169",
+      "tajik": "Меҳмон",
+      "transliteration": "",
+      "english": "guest",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0170",
+      "tajik": "Мизбон",
+      "transliteration": "",
+      "english": "host",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0171",
+      "tajik": "Коргар",
+      "transliteration": "",
+      "english": "worker",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0172",
+      "tajik": "Ронанда",
+      "transliteration": "",
+      "english": "driver",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0173",
+      "tajik": "Фурӯшанда",
+      "transliteration": "",
+      "english": "seller",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0174",
+      "tajik": "Харидор",
+      "transliteration": "",
+      "english": "buyer",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0175",
+      "tajik": "Муштарӣ",
+      "transliteration": "",
+      "english": "customer",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0176",
+      "tajik": "Корманди милитсия",
+      "transliteration": "",
+      "english": "police officer",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0177",
+      "tajik": "Ҳамшираи тиббӣ",
+      "transliteration": "",
+      "english": "nurse",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0178",
+      "tajik": "Муҳандис",
+      "transliteration": "",
+      "english": "engineer",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0179",
+      "tajik": "Деҳқон",
+      "transliteration": "",
+      "english": "farmer",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0180",
+      "tajik": "Ошпаз",
+      "transliteration": "",
+      "english": "cook",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0181",
+      "tajik": "Калонсол",
+      "transliteration": "",
+      "english": "adult",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0182",
+      "tajik": "Ном",
+      "transliteration": "",
+      "english": "name",
+      "category": "people",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0183",
+      "tajik": "Равған",
+      "transliteration": "",
+      "english": "oil",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0184",
+      "tajik": "Орд",
+      "transliteration": "",
+      "english": "flour",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0185",
+      "tajik": "Тухм",
+      "transliteration": "",
+      "english": "egg",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0186",
+      "tajik": "Панир",
+      "transliteration": "",
+      "english": "cheese",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0187",
+      "tajik": "Равғани маска",
+      "transliteration": "",
+      "english": "butter",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0188",
+      "tajik": "Шӯрбо",
+      "transliteration": "",
+      "english": "soup",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0189",
+      "tajik": "Картошка",
+      "transliteration": "",
+      "english": "potato",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0190",
+      "tajik": "Пиёз",
+      "transliteration": "",
+      "english": "onion",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0191",
+      "tajik": "Помидор",
+      "transliteration": "",
+      "english": "tomato",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0192",
+      "tajik": "Бодиринг",
+      "transliteration": "",
+      "english": "cucumber",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0193",
+      "tajik": "Сабзӣ",
+      "transliteration": "",
+      "english": "carrot",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0194",
+      "tajik": "Гӯшти мурғ",
+      "transliteration": "",
+      "english": "chicken",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0195",
+      "tajik": "Моҳӣ",
+      "transliteration": "",
+      "english": "fish",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0196",
+      "tajik": "Наҳорӣ",
+      "transliteration": "",
+      "english": "breakfast",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0197",
+      "tajik": "Хӯроки нисфирӯзӣ",
+      "transliteration": "",
+      "english": "lunch",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0198",
+      "tajik": "Хӯроки шом",
+      "transliteration": "",
+      "english": "dinner",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0199",
+      "tajik": "Гурусна",
+      "transliteration": "",
+      "english": "hungry",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0200",
+      "tajik": "Ташна",
+      "transliteration": "",
+      "english": "thirsty",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0201",
+      "tajik": "Ошхона",
+      "transliteration": "",
+      "english": "kitchen",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0202",
+      "tajik": "Ҳоҷатхона; ҳаммом",
+      "transliteration": "",
+      "english": "bathroom",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0203",
+      "tajik": "Хонаи хоб",
+      "transliteration": "",
+      "english": "bedroom",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0204",
+      "tajik": "Калид",
+      "transliteration": "",
+      "english": "key",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0205",
+      "tajik": "Телефон",
+      "transliteration": "",
+      "english": "phone",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0206",
+      "tajik": "Компютер",
+      "transliteration": "",
+      "english": "computer",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0207",
+      "tajik": "Интернет",
+      "transliteration": "",
+      "english": "internet",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0208",
+      "tajik": "Ручка",
+      "transliteration": "",
+      "english": "pen",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0209",
+      "tajik": "Коғаз",
+      "transliteration": "",
+      "english": "paper",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0210",
+      "tajik": "Халта; сумка",
+      "transliteration": "",
+      "english": "bag",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0211",
+      "tajik": "Либос",
+      "transliteration": "",
+      "english": "clothes",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0212",
+      "tajik": "Пойафзол",
+      "transliteration": "",
+      "english": "shoes",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0213",
+      "tajik": "Курта",
+      "transliteration": "",
+      "english": "shirt",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0214",
+      "tajik": "Шим",
+      "transliteration": "",
+      "english": "trousers",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0215",
+      "tajik": "Либос",
+      "transliteration": "",
+      "english": "dress",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0216",
+      "tajik": "Пули нақд",
+      "transliteration": "",
+      "english": "cash",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0217",
+      "tajik": "Бонк",
+      "transliteration": "",
+      "english": "bank",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0218",
+      "tajik": "Корт",
+      "transliteration": "",
+      "english": "card",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0219",
+      "tajik": "Расид",
+      "transliteration": "",
+      "english": "receipt",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0220",
+      "tajik": "Чипта",
+      "transliteration": "",
+      "english": "ticket",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0221",
+      "tajik": "Арзон",
+      "transliteration": "",
+      "english": "cheap",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0222",
+      "tajik": "Қимат",
+      "transliteration": "",
+      "english": "expensive",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0223",
+      "tajik": "Кушода",
+      "transliteration": "",
+      "english": "open",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0224",
+      "tajik": "Пӯшида",
+      "transliteration": "",
+      "english": "closed",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0225",
+      "tajik": "Чап",
+      "transliteration": "",
+      "english": "left",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0226",
+      "tajik": "Рост",
+      "transliteration": "",
+      "english": "right",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0227",
+      "tajik": "Рост ба пеш",
+      "transliteration": "",
+      "english": "straight ahead",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0228",
+      "tajik": "Боло",
+      "transliteration": "",
+      "english": "up",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0229",
+      "tajik": "Поён",
+      "transliteration": "",
+      "english": "down",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0230",
+      "tajik": "Дарун",
+      "transliteration": "",
+      "english": "inside",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0231",
+      "tajik": "Берун",
+      "transliteration": "",
+      "english": "outside",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0232",
+      "tajik": "Наздик",
+      "transliteration": "",
+      "english": "nearby",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0233",
+      "tajik": "Дур",
+      "transliteration": "",
+      "english": "far away",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0234",
+      "tajik": "Ҳозир",
+      "transliteration": "",
+      "english": "now",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0235",
+      "tajik": "Баъдтар",
+      "transliteration": "",
+      "english": "later",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0236",
+      "tajik": "Барвақт",
+      "transliteration": "",
+      "english": "early",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0237",
+      "tajik": "Дер",
+      "transliteration": "",
+      "english": "late",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0238",
+      "tajik": "Ҳамеша",
+      "transliteration": "",
+      "english": "always",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0239",
+      "tajik": "Аксар вақт",
+      "transliteration": "",
+      "english": "often",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0240",
+      "tajik": "Баъзан",
+      "transliteration": "",
+      "english": "sometimes",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0241",
+      "tajik": "Ҳеҷ гоҳ",
+      "transliteration": "",
+      "english": "never",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0242",
+      "tajik": "Як",
+      "transliteration": "",
+      "english": "one",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0243",
+      "tajik": "Ду",
+      "transliteration": "",
+      "english": "two",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0244",
+      "tajik": "Се",
+      "transliteration": "",
+      "english": "three",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0245",
+      "tajik": "Чор",
+      "transliteration": "",
+      "english": "four",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0246",
+      "tajik": "Панҷ",
+      "transliteration": "",
+      "english": "five",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0247",
+      "tajik": "Шаш",
+      "transliteration": "",
+      "english": "six",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0248",
+      "tajik": "Ҳафт",
+      "transliteration": "",
+      "english": "seven",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0249",
+      "tajik": "Ҳашт",
+      "transliteration": "",
+      "english": "eight",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0250",
+      "tajik": "Нӯҳ",
+      "transliteration": "",
+      "english": "nine",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0251",
+      "tajik": "Даҳ",
+      "transliteration": "",
+      "english": "ten",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0252",
+      "tajik": "Сад",
+      "transliteration": "",
+      "english": "hundred",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0253",
+      "tajik": "Ҳазор",
+      "transliteration": "",
+      "english": "thousand",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0254",
+      "tajik": "Душанбе",
+      "transliteration": "",
+      "english": "Monday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0255",
+      "tajik": "Сешанбе",
+      "transliteration": "",
+      "english": "Tuesday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0256",
+      "tajik": "Чоршанбе",
+      "transliteration": "",
+      "english": "Wednesday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0257",
+      "tajik": "Панҷшанбе",
+      "transliteration": "",
+      "english": "Thursday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0258",
+      "tajik": "Ҷумъа",
+      "transliteration": "",
+      "english": "Friday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0259",
+      "tajik": "Шанбе",
+      "transliteration": "",
+      "english": "Saturday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0260",
+      "tajik": "Якшанбе",
+      "transliteration": "",
+      "english": "Sunday",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0261",
+      "tajik": "Соат",
+      "transliteration": "",
+      "english": "hour",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0262",
+      "tajik": "Дақиқа",
+      "transliteration": "",
+      "english": "minute",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0263",
+      "tajik": "Сония",
+      "transliteration": "",
+      "english": "second",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0264",
+      "tajik": "Синфхона",
+      "transliteration": "",
+      "english": "classroom",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0265",
+      "tajik": "Дарс",
+      "transliteration": "",
+      "english": "lesson",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0266",
+      "tajik": "Вазифаи хонагӣ",
+      "transliteration": "",
+      "english": "homework",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0267",
+      "tajik": "Имтиҳон",
+      "transliteration": "",
+      "english": "exam",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0268",
+      "tajik": "Ёрӣ",
+      "transliteration": "",
+      "english": "help",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0269",
+      "tajik": "Мушкилот",
+      "transliteration": "",
+      "english": "problem",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0270",
+      "tajik": "Сабаб",
+      "transliteration": "",
+      "english": "reason",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0271",
+      "tajik": "Ғоя; фикр",
+      "transliteration": "",
+      "english": "idea",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0272",
+      "tajik": "Муҳим",
+      "transliteration": "",
+      "english": "important",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0273",
+      "tajik": "Тайёр",
+      "transliteration": "",
+      "english": "ready",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0274",
+      "tajik": "Банд",
+      "transliteration": "",
+      "english": "busy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0275",
+      "tajik": "Озод",
+      "transliteration": "",
+      "english": "free",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0276",
+      "tajik": "Хаста",
+      "transliteration": "",
+      "english": "tired",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0277",
+      "tajik": "Хушбахт",
+      "transliteration": "",
+      "english": "happy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0278",
+      "tajik": "Ғамгин",
+      "transliteration": "",
+      "english": "sad",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0279",
+      "tajik": "Қаҳрнок",
+      "transliteration": "",
+      "english": "angry",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0280",
+      "tajik": "Тарсида",
+      "transliteration": "",
+      "english": "afraid",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0281",
+      "tajik": "Бемор",
+      "transliteration": "",
+      "english": "sick",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0282",
+      "tajik": "Солим",
+      "transliteration": "",
+      "english": "healthy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0283",
+      "tajik": "Дард",
+      "transliteration": "",
+      "english": "pain",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0284",
+      "tajik": "Дору",
+      "transliteration": "",
+      "english": "medicine",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0285",
+      "tajik": "Беморхона",
+      "transliteration": "",
+      "english": "hospital",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0286",
+      "tajik": "Дорухона",
+      "transliteration": "",
+      "english": "pharmacy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0287",
+      "tajik": "Вақти қабул",
+      "transliteration": "",
+      "english": "appointment",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0288",
+      "tajik": "Харидан",
+      "transliteration": "",
+      "english": "to buy",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0289",
+      "tajik": "Фурӯхтан",
+      "transliteration": "",
+      "english": "to sell",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0290",
+      "tajik": "Пардохт кардан",
+      "transliteration": "",
+      "english": "to pay",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0291",
+      "tajik": "Интизор шудан",
+      "transliteration": "",
+      "english": "to wait",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0292",
+      "tajik": "Занг задан",
+      "transliteration": "",
+      "english": "to call",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0293",
+      "tajik": "Пурсидан",
+      "transliteration": "",
+      "english": "to ask",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0294",
+      "tajik": "Ҷавоб додан",
+      "transliteration": "",
+      "english": "to answer",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0295",
+      "tajik": "Кор кардан",
+      "transliteration": "",
+      "english": "to work",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0296",
+      "tajik": "Таҳсил кардан",
+      "transliteration": "",
+      "english": "to study",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0297",
+      "tajik": "Хобидан",
+      "transliteration": "",
+      "english": "to sleep",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0298",
+      "tajik": "Аз хоб хестан",
+      "transliteration": "",
+      "english": "to wake up",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0299",
+      "tajik": "Пухтан",
+      "transliteration": "",
+      "english": "to cook",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0300",
+      "tajik": "Тоза кардан",
+      "transliteration": "",
+      "english": "to clean",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0301",
+      "tajik": "Кушодан",
+      "transliteration": "",
+      "english": "to open",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0302",
+      "tajik": "Пӯшидан",
+      "transliteration": "",
+      "english": "to close",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0303",
+      "tajik": "Ёфтан",
+      "transliteration": "",
+      "english": "to find",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0304",
+      "tajik": "Гум кардан",
+      "transliteration": "",
+      "english": "to lose",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0305",
+      "tajik": "Овардан",
+      "transliteration": "",
+      "english": "to bring",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0306",
+      "tajik": "Гирифтан",
+      "transliteration": "",
+      "english": "to take",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0307",
+      "tajik": "Додан",
+      "transliteration": "",
+      "english": "to give",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0308",
+      "tajik": "Лозим будан",
+      "transliteration": "",
+      "english": "to need",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0309",
+      "tajik": "Хостан",
+      "transliteration": "",
+      "english": "to want",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0310",
+      "tajik": "Писандидан",
+      "transliteration": "",
+      "english": "to like",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0311",
+      "tajik": "Дар хотир доштан",
+      "transliteration": "",
+      "english": "to remember",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0312",
+      "tajik": "Фаромӯш кардан",
+      "transliteration": "",
+      "english": "to forget",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0313",
+      "tajik": "Оғоз кардан",
+      "transliteration": "",
+      "english": "to start",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0314",
+      "tajik": "Анҷом додан",
+      "transliteration": "",
+      "english": "to finish",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0315",
+      "tajik": "Зиндагӣ кардан",
+      "transliteration": "",
+      "english": "to live",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0316",
+      "tajik": "Роҳ рафтан",
+      "transliteration": "",
+      "english": "to walk",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0317",
+      "tajik": "Мошин рондан",
+      "transliteration": "",
+      "english": "to drive",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0318",
+      "tajik": "Сафар кардан",
+      "transliteration": "",
+      "english": "to travel",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0319",
+      "tajik": "Гӯш кардан",
+      "transliteration": "",
+      "english": "to listen",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0320",
+      "tajik": "Тамошо кардан",
+      "transliteration": "",
+      "english": "to watch",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0321",
+      "tajik": "Фикр кардан",
+      "transliteration": "",
+      "english": "to think",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0322",
+      "tajik": "Бовар кардан",
+      "transliteration": "",
+      "english": "to believe",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0323",
+      "tajik": "Интихоб кардан",
+      "transliteration": "",
+      "english": "to choose",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0324",
+      "tajik": "Тағйир додан",
+      "transliteration": "",
+      "english": "to change",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0325",
+      "tajik": "Фиристодан",
+      "transliteration": "",
+      "english": "to send",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0326",
+      "tajik": "Қабул кардан",
+      "transliteration": "",
+      "english": "to receive",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0327",
+      "tajik": "Истифода бурдан",
+      "transliteration": "",
+      "english": "to use",
+      "category": "everyday",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0328",
+      "tajik": "Обу ҳаво",
+      "transliteration": "",
+      "english": "weather",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0329",
+      "tajik": "Офтобӣ",
+      "transliteration": "",
+      "english": "sunny",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0330",
+      "tajik": "Абр",
+      "transliteration": "",
+      "english": "cloud",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0331",
+      "tajik": "Абрнок",
+      "transliteration": "",
+      "english": "cloudy",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0332",
+      "tajik": "Тӯфон",
+      "transliteration": "",
+      "english": "storm",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0333",
+      "tajik": "Раъду барқ",
+      "transliteration": "",
+      "english": "thunder",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0334",
+      "tajik": "Барқ",
+      "transliteration": "",
+      "english": "lightning",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0335",
+      "tajik": "Ях",
+      "transliteration": "",
+      "english": "ice",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0336",
+      "tajik": "Гарм",
+      "transliteration": "",
+      "english": "warm",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0337",
+      "tajik": "Салқин",
+      "transliteration": "",
+      "english": "cool",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0338",
+      "tajik": "Водӣ",
+      "transliteration": "",
+      "english": "valley",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0339",
+      "tajik": "Киштзор",
+      "transliteration": "",
+      "english": "field",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0340",
+      "tajik": "Боғ",
+      "transliteration": "",
+      "english": "garden",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0341",
+      "tajik": "Алаф",
+      "transliteration": "",
+      "english": "grass",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0342",
+      "tajik": "Ҳайвон",
+      "transliteration": "",
+      "english": "animal",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0343",
+      "tajik": "Саг",
+      "transliteration": "",
+      "english": "dog",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0344",
+      "tajik": "Гурба",
+      "transliteration": "",
+      "english": "cat",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0345",
+      "tajik": "Парранда",
+      "transliteration": "",
+      "english": "bird",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0346",
+      "tajik": "Асп",
+      "transliteration": "",
+      "english": "horse",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0347",
+      "tajik": "Гов",
+      "transliteration": "",
+      "english": "cow",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0348",
+      "tajik": "Гӯсфанд",
+      "transliteration": "",
+      "english": "sheep",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0349",
+      "tajik": "Буз",
+      "transliteration": "",
+      "english": "goat",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0350",
+      "tajik": "Мурғ",
+      "transliteration": "",
+      "english": "chicken (animal)",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0351",
+      "tajik": "Барг",
+      "transliteration": "",
+      "english": "leaf",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
+    },
+    {
+      "id": "daily-en-tg-0352",
+      "tajik": "Ҳаво",
+      "transliteration": "",
+      "english": "air",
+      "category": "nature",
+      "example": "",
+      "notes": "Common everyday equivalent; review context and spelling with fluent Tajik speakers."
     }
   ]
 }
