@@ -7,7 +7,7 @@ Open-source, offline-first utilities for working with Tajik text.
 ## Tools
 
 ### Vocabulary explorer
-- Search Tajik Cyrillic, English glosses, and transliteration.
+- Search English and Tajik words and phrases in both directions.\n- Switch display direction between English → Tajik, Tajik → English, or both.\n- Includes a growing editorial starter glossary; meanings require fluent-speaker review.
 - Filter entries by category.
 - Read short examples and editorial notes.
 - Vocabulary is stored in JSON and can be reviewed through pull requests.
