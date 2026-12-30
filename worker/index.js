@@ -89,7 +89,7 @@ export default {
         body: JSON.stringify({
           model: env.OPENAI_MODEL || "gpt-6.3-astra",
           instructions,
-          input: `Source language: ${sourceLanguage}. Target language: ${targetLanguage}.\\n\\nText to translate:\\n${text}`,
+          input: `Source language: ${sourceLanguage}. Target language: ${targetLanguage}.\n\nText to translate:\n${text}`,
           max_output_tokens: 2000
         })
       });
@@ -112,7 +112,7 @@ export default {
       .flatMap(item => item.content || [])
       .filter(item => item.type === "output_text")
       .map(item => item.text || "")
-      .join("\\n")
+      .join("\n")
       .trim();
 
     if (!translation) return json({ error: "The AI service returned no translation." }, 502, origin);
