@@ -18,11 +18,11 @@ fetch("./data/vocabulary.json").then(r=>{if(!r.ok)throw Error(`Vocabulary reques
 
 // AI translator frontend scaffold. No API key or model call is included in this static site.
 const translateInput=$("#translate-input"),translateOutput=$("#translate-output"),translateButton=$("#translate-button"),translateStatus=$("#translate-status"),sourceLanguage=$("#source-language"),targetLanguage=$("#target-language");
-const TRANSLATE_API_URL="";
+const TRANSLATE_API_URL="https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev/translate";
 translateButton.addEventListener("click",async()=>{
   const text=translateInput.value.trim();
   if(!text){translateStatus.textContent="Enter text to translate first.";return}
-  if(!TRANSLATE_API_URL){translateStatus.textContent="AI translation is not connected yet. Follow API_SETUP.md to deploy a secure backend, then set TRANSLATE_API_URL to its public HTTPS endpoint.";return}
+  if(!TRANSLATE_API_URL||TRANSLATE_API_URL.includes("YOUR-WORKER-NAME")){translateStatus.textContent="The translation server is not configured yet. Follow API_SETUP.md and replace the placeholder Worker URL in app.js.";return}
   translateButton.disabled=true;translateStatus.textContent="Translating…";
   try{
     const response=await fetch(TRANSLATE_API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,sourceLanguage:sourceLanguage.value,targetLanguage:targetLanguage.value})});
