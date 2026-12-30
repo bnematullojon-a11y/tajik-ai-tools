@@ -1,0 +1,29 @@
+name: Vocabulary correction or addition
+description: Suggest a Tajik vocabulary correction or new entry
+title: "[Language data]: "
+labels: ["language-data"]
+body:
+  - type: input
+    id: tajik
+    attributes:
+      label: Tajik word or phrase
+    validations:
+      required: true
+  - type: input
+    id: english
+    attributes:
+      label: English meaning
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Example, context, or usage note
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or reviewer context
+    validations:
+      required: true
