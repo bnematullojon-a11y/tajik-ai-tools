@@ -2,7 +2,7 @@
 
 Open-source, offline-first utilities for working with Tajik text.
 
-**Status: early prototype — community review needed.** The project currently includes a browser-based vocabulary explorer and a Tajik text utility. It has no backend, analytics, user accounts, or external API dependency.
+**Status: early prototype — community review needed.** The project includes a browser-based vocabulary explorer, a Tajik text utility, and an AI translator interface with a Cloudflare Worker backend scaffold. AI translation requires a separately deployed Worker and an OpenAI API key stored as a Cloudflare secret.
 
 ## Tools
 
@@ -29,7 +29,7 @@ Open `index.html` in a modern browser. If local JSON loading is blocked, run:
 python -m http.server 8000
 ```
 
-Then visit http://localhost:8000. No build step, package installation, account, or API key is required.
+Then visit http://localhost:8000. The static frontend needs no build step. The optional AI translation backend requires Cloudflare, Wrangler or the dashboard editor, and an OpenAI API key stored as a Worker secret.
 
 ## Quality and contribution
 
@@ -44,7 +44,7 @@ Do not add unverified entries just to increase the word count. Language contribu
 
 - The vocabulary list is a small starter dataset, not a comprehensive dictionary.
 - Entries have not yet undergone documented review by multiple native speakers.
-- No automatic translation, AI model, grammar checker, or speech recognition is included.
+- AI translation is not active until the Cloudflare Worker is deployed and configured with an OpenAI API key.
 - The text utility is local-only and does not save text to a server.
 
 ## Maintainer transparency
